@@ -1,0 +1,11 @@
+git branch
+* feature-mensaje-bienvenida
+  main
+
+
+git log --oneline
+4e8de7d (HEAD -> feature-mensaje-bienvenida) Añade mensaje de bienvenida en rama feature
+9e7d4d7 (main) Versión inicial de la aplicación
+ffd59dd (origin/main, origin/HEAD) add deadline
+a085ca8 Initial commit
+
